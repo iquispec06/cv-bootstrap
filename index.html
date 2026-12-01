@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Ian José Quispe Cadena</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+            font-size: 18px;
+        }
+        body {
+            background-color: #f4f6f9;
+            padding-top: 70px;
+        }
+        .cv-container {
+            max-width: 1000px;
+            background: #ffffff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        .sidebar {
+            background-color: #1e293b;
+            color: #f8fafc;
+        }
+        .section-title {
+            border-bottom: 3px solid #0d6efd;
+            padding-bottom: 6px;
+            margin-bottom: 18px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        section {
+            scroll-margin-top: 85px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">Ian Quispe</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#perfil">Perfil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#educacion">Educación</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#certificaciones">Certificaciones</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="inicio" class="container cv-container rounded overflow-hidden my-4">
+        <div class="row">
+            
+            <!-- Columna izquierda -->
+            <div id="contacto" class="col-md-4 sidebar p-4">
+                <div class="text-center mb-4">
+                    <img src="foto.jpg" alt="Foto de perfil" class="rounded-circle img-thumbnail mb-3" width="150">
+                    <h3 class="fw-bold mb-1">Ian José Quispe Cadena</h3>
+                    <p class="text-info mb-0">Estudiante de Ingeniería de Sistemas</p>
+                </div>
+
+                <hr class="border-secondary">
+
+                <h5 class="text-uppercase fw-bold text-info mt-4 mb-3">Contacto</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><strong>Ubicación:</strong> Cajamarca, Perú</li>
+                    <li class="mb-2"><strong>Correo:</strong> iquispec24_1@unc.edu.pe</li>
+                    <li class="mb-2"><strong>Teléfono:</strong> +51 931 178 110</li>
+                    <li class="mb-2"><strong>GitHub:</strong> github.com/iquispec06</li>
+                </ul>
+
+                <h5 class="text-uppercase fw-bold text-info mt-4 mb-3">Habilidades</h5>
+                <div class="mb-3">
+                    <span class="badge bg-primary me-1 mb-2 p-2">HTML5</span>
+                    <span class="badge bg-primary me-1 mb-2 p-2">CSS3</span>
+                    <span class="badge bg-primary me-1 mb-2 p-2">Bootstrap 5</span>
+                    <span class="badge bg-primary me-1 mb-2 p-2">Python</span>
+                    <span class="badge bg-primary me-1 mb-2 p-2">GitHub</span>
+                    <span class="badge bg-primary me-1 mb-2 p-2">Java</span>
+                </div>
+
+                <h5 class="text-uppercase fw-bold text-info mt-4 mb-3">Idiomas</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-1"><strong>Español:</strong> Nativo</li>
+                    <li class="mb-1"><strong>Inglés:</strong> Básico / Intermedio</li>
+                </ul>
+            </div>
+
+            <!-- Columna derecha -->
+            <div class="col-md-8 p-4 p-md-5">
+                
+                <section id="perfil" class="mb-5">
+                    <h4 class="section-title text-dark">Perfil</h4>
+                    <p class="text-muted">
+                        Estudiante de Ingeniería de Sistemas en la Universidad Nacional de Cajamarca, con conocimientos básicos en desarrollo web con HTML y Bootstrap, además de fundamentos de programación en Python y Java. Interesado en seguir aprendiendo y desarrollando proyectos de software.
+                    </p>
+                </section>
+
+                <section id="educacion" class="mb-5">
+                    <h4 class="section-title text-dark">Educación</h4>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="fw-bold mb-0">Ingeniería de Sistemas</h5>
+                            <span class="badge bg-secondary">En curso</span>
+                        </div>
+                        <span class="text-muted">Universidad Nacional de Cajamarca</span>
+                    </div>
+                </section>
+
+                <section id="certificaciones" class="mb-5">
+                    <h4 class="section-title text-dark">Certificaciones</h4>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="fw-bold mb-0">Fundamentos de Python 1</h5>
+                            <span class="text-muted">Octubre 2026</span>
+                        </div>
+                        <span class="text-primary fw-semibold d-block mb-1">Cisco Networking Academy</span>
+                        <p class="text-muted mb-0">
+                            Lógica de programación, estructuras de datos básicas, control de flujo y funciones en Python.
+                        </p>
+                    </div>
+                </section>
+
+                <section id="proyectos">
+                    <h4 class="section-title text-dark">Proyectos Académicos</h4>
+                    
+                    <div class="card border-light bg-light mb-3">
+                        <div class="card-body p-3">
+                            <h5 class="fw-bold mb-1">KowiiApp</h5>
+                            <p class="text-muted mb-0">
+                                Proyecto académico desarrollado en equipo, encargado de organizar el repositorio, las ramas de trabajo y el seguimiento de cambios del proyecto.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card border-light bg-light">
+                        <div class="card-body p-3">
+                            <h5 class="fw-bold mb-1">Currículum Vitae Web</h5>
+                            <p class="text-muted mb-0">
+                                Página web personal de una sola vista estructurada con HTML5 y Bootstrap 5, publicada en GitHub.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
